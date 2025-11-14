@@ -1,0 +1,62 @@
+# ---- Python / General ----
+__pycache__/
+*.py[cod]
+*.pyo
+*.so
+
+# Byte-compiled / optimized / DLL files
+*.pyc
+*.pyd
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Build outputs
+build/
+dist/
+.eggs/
+*.egg-info/
+
+# Caches
+.mypy_cache/
+.pytest_cache/
+.cache/
+.coverage
+htmlcov/
+
+# Logs
+*.log
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE & Editor folders
+.vscode/
+.idea/
+
+# macOS / Windows clutter
+.DS_Store
+Thumbs.db
+
+# Environment / secrets
+.env
+*.env
+
+# ADK runtime artifacts
+adk_sessions/
+
+# Node
+node_modules/
+
+# Database / data artifacts
+*.db
+*.sqlite
+
+# Ignore personal notebooks or temp files
+*.swp
+*~
+
+# End of .gitignore
